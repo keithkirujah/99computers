@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T18:00:45.090Z",
+  "updated": "2026-12-13T18:09:18.176Z",
   "categories": [
     {
       "name": "GAMING",
@@ -16,6 +16,82 @@
     }
   ],
   "products": [
+    {
+      "id": "p-mxm5kx46",
+      "name": "DELL E5570",
+      "cat": "Laptops",
+      "brand": "Dell",
+      "price": 30000,
+      "cost": 20000,
+      "sale": 26000,
+      "qty": 1,
+      "min": 2,
+      "desc": "",
+      "featured": false,
+      "deal": false,
+      "images": [
+        "/images/shop/p-mxm5kx46-2-mxm5m9hd.jpg",
+        "/images/shop/p-mxm5kx46-2-mxm5mcwu.jpg"
+      ],
+      "specs": [
+        [
+          "Core",
+          "I5"
+        ],
+        [
+          "Gen",
+          "8th"
+        ],
+        [
+          "Ram",
+          "8gb"
+        ],
+        [
+          "Ssd",
+          "256"
+        ]
+      ],
+      "created": 1797185057191
+    },
+    {
+      "id": "p-mxm5f84b",
+      "name": "Dell 3520",
+      "cat": "Laptops",
+      "brand": "Dell",
+      "price": 40000,
+      "cost": 30000,
+      "sale": 35000,
+      "qty": 1,
+      "min": 2,
+      "desc": "Dell 3520 with shared graphics of 8gb",
+      "featured": false,
+      "deal": false,
+      "images": [
+        "/images/shop/p-mxm5f84b-1-mxm5gl9q.jpg",
+        "/images/shop/p-mxm5f84b-2-mxm5gyt8.jpg",
+        "/images/shop/p-mxm5f84b-3-mxm5h25y.jpg",
+        "/images/shop/p-mxm5f84b-4-mxm5h486.jpg"
+      ],
+      "specs": [
+        [
+          "Core",
+          "I7"
+        ],
+        [
+          "Gen",
+          "11th"
+        ],
+        [
+          "Ram",
+          "8gb expandable"
+        ],
+        [
+          "Ssd",
+          "256"
+        ]
+      ],
+      "created": 1797184791515
+    },
     {
       "id": "p-mxm5b39h",
       "name": "Hp 745 G6",
