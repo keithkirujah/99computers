@@ -1,5 +1,10 @@
 [
   {
+    "time": "2026-12-13T18:09:20.295Z",
+    "user": "site",
+    "action": "Added product: DELL E5570"
+  },
+  {
     "time": "2026-12-13T18:00:47.543Z",
     "user": "site",
     "action": "Added product: Hp 745 G6"
@@ -493,10 +498,5 @@
     "time": "2026-11-05T13:14:20.748Z",
     "user": "staff",
     "action": "Deleted product: Brown Orchid"
-  },
-  {
-    "time": "2026-11-05T13:12:00.609Z",
-    "user": "staff",
-    "action": "Added product: Brown Orchid"
   }
 ]
