@@ -1,5 +1,10 @@
 [
   {
+    "time": "2026-12-13T18:00:47.543Z",
+    "user": "site",
+    "action": "Added product: Hp 745 G6"
+  },
+  {
     "time": "2026-11-17T16:35:39.563Z",
     "user": "staff",
     "action": "Added product: Miss Armaf Chic"
@@ -493,10 +498,5 @@
     "time": "2026-11-05T13:12:00.609Z",
     "user": "staff",
     "action": "Added product: Brown Orchid"
-  },
-  {
-    "time": "2026-11-05T11:27:27.077Z",
-    "user": "site",
-    "action": "Added product: aura"
   }
 ]
