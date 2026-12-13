@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-17T16:35:36.116Z",
+  "updated": "2026-12-13T18:00:45.090Z",
   "categories": [
     {
       "name": "GAMING",
@@ -16,6 +16,43 @@
     }
   ],
   "products": [
+    {
+      "id": "p-mxm5b39h",
+      "name": "Hp 745 G6",
+      "cat": "Laptops",
+      "brand": "Hp",
+      "price": 38000,
+      "cost": 28000,
+      "sale": 35000,
+      "qty": 1,
+      "min": 2,
+      "desc": "AMD processor",
+      "featured": false,
+      "deal": false,
+      "images": [
+        "/images/shop/p-mxm5b39h-1-mxm5cmx7.jpg",
+        "/images/shop/p-mxm5b39h-2-mxm5cq0u.jpg",
+        "/images/shop/p-mxm5b39h-3-mxm5csng.jpg",
+        "/images/shop/p-mxm5b39h-4-mxm5cv0x.jpg",
+        "/images/shop/p-mxm5b39h-5-mxm5cxgb.jpg",
+        "/images/shop/p-mxm5b39h-6-mxm5d00p.jpg"
+      ],
+      "specs": [
+        [
+          "Cpu",
+          "Amd ryzen 5 pro"
+        ],
+        [
+          "Ram",
+          "16 gb"
+        ],
+        [
+          "Ssd",
+          "256gb"
+        ]
+      ],
+      "created": 1797184598597
+    },
     {
       "id": "p-mwkwunij",
       "name": "Miss Armaf Chic",
